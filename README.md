@@ -38,3 +38,48 @@ SmartSpend/
     ├── dashboard.png
     ├── transactions.png
     └── analytics.png
+````
+
+## Screenshots
+
+### Dashboard
+
+![SmartSpend Dashboard](screenshots/dashboard.png)
+
+### Transactions
+
+![SmartSpend Transactions](screenshots/transactions.png)
+
+### Analytics
+
+![SmartSpend Analytics](screenshots/analytics.png)
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in a modern web browser.
+4. Add transactions and explore the dashboard, analytics, and savings goals.
+
+No server or additional installation is required.
+
+## Implementation Notes
+
+* Expense categorization is implemented using predefined keyword rules.
+* Charts are rendered using Chart.js.
+* Transaction and savings goal data are stored locally in the browser using `localStorage`.
+* The application runs entirely on the client side.
+
+## Future Improvements
+
+* User authentication and personalized accounts
+* Database-backed storage
+* Budget limits and spending alerts
+* Export transactions to CSV
+* More advanced expense categorization
+* Cloud-based data synchronization
+
+## Author
+
+**Tasbiya Shafeen**
+
